@@ -1,0 +1,494 @@
+{
+  "facts": [
+    {
+      "id": "wiki-71357738",
+      "title": "NewJeans",
+      "pageUrl": "https://en.wikipedia.org/wiki/NewJeans",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/NewJeans_2023_MelonMusicAwards_composite.jpg/960px-NewJeans_2023_MelonMusicAwards_composite.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/NewJeans_2023_MelonMusicAwards_composite.jpg/1920px-NewJeans_2023_MelonMusicAwards_composite.jpg",
+      "width": 1920,
+      "height": 986,
+      "caption": [
+        {
+          "text": "NewJeans",
+          "href": "https://en.wikipedia.org/wiki/NewJeans"
+        },
+        {
+          "text": " at the 2023 Melon Music Awards."
+        }
+      ]
+    },
+    {
+      "id": "wiki-76306144",
+      "title": "Minji (singer)",
+      "pageUrl": "https://en.wikipedia.org/wiki/Minji_(singer)",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Minji_Olens_2024_FW_1.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Minji_Olens_2024_FW_1.jpg",
+      "width": 1920,
+      "height": 2631,
+      "caption": [
+        {
+          "text": "Minji",
+          "href": "https://en.wikipedia.org/wiki/Minji_(singer)"
+        },
+        {
+          "text": " of NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71522701",
+      "title": "Hanni (singer)",
+      "pageUrl": "https://en.wikipedia.org/wiki/Hanni_(singer)",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hanni_241022.png",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hanni_241022.png",
+      "width": 1920,
+      "height": 2683,
+      "caption": [
+        {
+          "text": "Hanni",
+          "href": "https://en.wikipedia.org/wiki/Hanni_(singer)"
+        },
+        {
+          "text": " of NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71522785",
+      "title": "Danielle (singer)",
+      "pageUrl": "https://en.wikipedia.org/wiki/Danielle_(singer)",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/240910_NewJeans_Danielle.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/240910_NewJeans_Danielle.jpg",
+      "width": 1920,
+      "height": 2561,
+      "caption": [
+        {
+          "text": "Danielle",
+          "href": "https://en.wikipedia.org/wiki/Danielle_(singer)"
+        },
+        {
+          "text": " of NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71522786",
+      "title": "Haerin",
+      "pageUrl": "https://en.wikipedia.org/wiki/Haerin",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/30082026_HAERIN_X_MARIE_CLAIRE_KOREA_8.png/960px-30082026_HAERIN_X_MARIE_CLAIRE_KOREA_8.png",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/30082026_HAERIN_X_MARIE_CLAIRE_KOREA_8.png",
+      "width": 1920,
+      "height": 2565,
+      "caption": [
+        {
+          "text": "Haerin",
+          "href": "https://en.wikipedia.org/wiki/Haerin"
+        },
+        {
+          "text": " of NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71522018",
+      "title": "Hyein",
+      "pageUrl": "https://en.wikipedia.org/wiki/Hyein",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Hyein_of_NewJeans%2C_July_26%2C_2024.png/960px-Hyein_of_NewJeans%2C_July_26%2C_2024.png",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hyein_of_NewJeans%2C_July_26%2C_2024.png",
+      "width": 1920,
+      "height": 2572,
+      "caption": [
+        {
+          "text": "Hyein",
+          "href": "https://en.wikipedia.org/wiki/Hyein"
+        },
+        {
+          "text": " of NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71366906",
+      "title": "Min Hee-jin",
+      "pageUrl": "https://en.wikipedia.org/wiki/Min_Hee-jin",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png",
+      "width": 1920,
+      "height": 2302,
+      "caption": [
+        {
+          "text": "Min Hee-jin",
+          "href": "https://en.wikipedia.org/wiki/Min_Hee-jin"
+        },
+        {
+          "text": ", the producer who formed NewJeans."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71466088",
+      "title": "NewJeans discography",
+      "pageUrl": "https://en.wikipedia.org/wiki/NewJeans_discography",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/NewJeans_Incheon_Airport_Public_Relations_Ambassador_Ceremony_3.jpg/960px-NewJeans_Incheon_Airport_Public_Relations_Ambassador_Ceremony_3.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NewJeans_Incheon_Airport_Public_Relations_Ambassador_Ceremony_3.jpg",
+      "width": 1920,
+      "height": 1469,
+      "caption": [
+        {
+          "text": "NewJeans",
+          "href": "https://en.wikipedia.org/wiki/NewJeans"
+        },
+        {
+          "text": " at their Incheon Airport ambassador ceremony."
+        }
+      ]
+    },
+    {
+      "id": "wiki-71576447",
+      "title": "NewJeans videography",
+      "pageUrl": "https://en.wikipedia.org/wiki/NewJeans_videography",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/NewJeans_theMEGASTUDY.jpg/960px-NewJeans_theMEGASTUDY.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NewJeans_theMEGASTUDY.jpg",
+      "width": 1920,
+      "height": 1151,
+      "caption": [
+        {
+          "text": "NewJeans",
+          "href": "https://en.wikipedia.org/wiki/NewJeans"
+        },
+        {
+          "text": " in a MegaStudy photograph."
+        }
+      ]
+    },
+    {
+      "id": "wiki-240940",
+      "title": "LeBron James",
+      "pageUrl": "https://en.wikipedia.org/wiki/LeBron_James",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/960px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg",
+      "width": 1920,
+      "height": 2225,
+      "caption": [
+        {
+          "text": "LeBron James",
+          "href": "https://en.wikipedia.org/wiki/LeBron_James"
+        },
+        {
+          "text": " of the Los Angeles Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-28357630",
+      "title": "Anthony Davis",
+      "pageUrl": "https://en.wikipedia.org/wiki/Anthony_Davis",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Washington_Wizards_vs._Orlando_Magic_-_55682386582_%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Washington_Wizards_vs._Orlando_Magic_-_55682386582_%28cropped%29.jpg",
+      "width": 1920,
+      "height": 2716,
+      "caption": [
+        {
+          "text": "Anthony Davis",
+          "href": "https://en.wikipedia.org/wiki/Anthony_Davis"
+        },
+        {
+          "text": " of the Los Angeles Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-46600275",
+      "title": "Luka Dončić",
+      "pageUrl": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg",
+      "width": 1920,
+      "height": 2618,
+      "caption": [
+        {
+          "text": "Luka Dončić",
+          "href": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87"
+        },
+        {
+          "text": ", who plays for the Los Angeles Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-65807476",
+      "title": "Austin Reaves",
+      "pageUrl": "https://en.wikipedia.org/wiki/Austin_Reaves",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Austin_Reaves_drives.jpg/960px-Austin_Reaves_drives.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Austin_Reaves_drives.jpg/1920px-Austin_Reaves_drives.jpg",
+      "width": 1920,
+      "height": 3034,
+      "caption": [
+        {
+          "text": "Austin Reaves",
+          "href": "https://en.wikipedia.org/wiki/Austin_Reaves"
+        },
+        {
+          "text": " driving for the Los Angeles Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-36753",
+      "title": "Magic Johnson",
+      "pageUrl": "https://en.wikipedia.org/wiki/Magic_Johnson",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/960px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg",
+      "width": 1920,
+      "height": 2558,
+      "caption": [
+        {
+          "text": "Magic Johnson",
+          "href": "https://en.wikipedia.org/wiki/Magic_Johnson"
+        },
+        {
+          "text": ", who led the Lakers' Showtime teams."
+        }
+      ]
+    },
+    {
+      "id": "wiki-16899",
+      "title": "Kareem Abdul-Jabbar",
+      "pageUrl": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/960px-Kareem_Abdul-Jabbar_May_2014.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/1920px-Kareem_Abdul-Jabbar_May_2014.jpg",
+      "width": 1920,
+      "height": 2660,
+      "caption": [
+        {
+          "text": "Kareem Abdul-Jabbar",
+          "href": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar"
+        },
+        {
+          "text": ", the Lakers center known for the skyhook."
+        }
+      ]
+    },
+    {
+      "id": "wiki-246185",
+      "title": "Kobe Bryant",
+      "pageUrl": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Kobe_Bryant_Dec_2014.jpg/960px-Kobe_Bryant_Dec_2014.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Kobe_Bryant_Dec_2014.jpg/1920px-Kobe_Bryant_Dec_2014.jpg",
+      "width": 1920,
+      "height": 1830,
+      "caption": [
+        {
+          "text": "Kobe Bryant",
+          "href": "https://en.wikipedia.org/wiki/Kobe_Bryant"
+        },
+        {
+          "text": ", who spent his whole career with the Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-147726",
+      "title": "Shaquille O'Neal",
+      "pageUrl": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg/960px-TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg",
+      "width": 1920,
+      "height": 2542,
+      "caption": [
+        {
+          "text": "Shaquille O'Neal",
+          "href": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
+        },
+        {
+          "text": ", who won three championships with the Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-331363",
+      "title": "Jerry West",
+      "pageUrl": "https://en.wikipedia.org/wiki/Jerry_West",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jerry_West_1972.jpeg/960px-Jerry_West_1972.jpeg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jerry_West_1972.jpeg",
+      "width": 1920,
+      "height": 2469,
+      "caption": [
+        {
+          "text": "Jerry West",
+          "href": "https://en.wikipedia.org/wiki/Jerry_West"
+        },
+        {
+          "text": ", the Lakers guard whose silhouette became the NBA logo."
+        }
+      ]
+    },
+    {
+      "id": "wiki-663591",
+      "title": "Phil Jackson",
+      "pageUrl": "https://en.wikipedia.org/wiki/Phil_Jackson",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Phil_Jackson_3_cropped.jpg/960px-Phil_Jackson_3_cropped.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Phil_Jackson_3_cropped.jpg",
+      "width": 1920,
+      "height": 2240,
+      "caption": [
+        {
+          "text": "Phil Jackson",
+          "href": "https://en.wikipedia.org/wiki/Phil_Jackson"
+        },
+        {
+          "text": ", who coached the Lakers to five championships."
+        }
+      ]
+    },
+    {
+      "id": "wiki-516154",
+      "title": "Crypto.com Arena",
+      "pageUrl": "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/960px-Crypto.com_Arena_exterior_2023.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1920px-Crypto.com_Arena_exterior_2023.jpg",
+      "width": 1920,
+      "height": 1133,
+      "caption": [
+        {
+          "text": "Crypto.com Arena",
+          "href": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+        },
+        {
+          "text": ", home of the Los Angeles Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-765817",
+      "title": "Kia Forum",
+      "pageUrl": "https://en.wikipedia.org/wiki/Kia_Forum",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Forum_Inglewood.JPG/960px-Forum_Inglewood.JPG",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Forum_Inglewood.JPG/1920px-Forum_Inglewood.JPG",
+      "width": 1920,
+      "height": 1008,
+      "caption": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "Kia Forum",
+          "href": "https://en.wikipedia.org/wiki/Kia_Forum"
+        },
+        {
+          "text": " in Inglewood, the Lakers' home from 1967 to 1999."
+        }
+      ]
+    },
+    {
+      "id": "wiki-68363",
+      "title": "Chick Hearn",
+      "pageUrl": "https://en.wikipedia.org/wiki/Chick_Hearn",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chick_Hearn_1963.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chick_Hearn_1963.jpg",
+      "width": 1920,
+      "height": 2287,
+      "caption": [
+        {
+          "text": "Chick Hearn",
+          "href": "https://en.wikipedia.org/wiki/Chick_Hearn"
+        },
+        {
+          "text": ", who called Lakers games for four decades."
+        }
+      ]
+    },
+    {
+      "id": "wiki-156093",
+      "title": "Pau Gasol",
+      "pageUrl": "https://en.wikipedia.org/wiki/Pau_Gasol",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/PauCaptura.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/PauCaptura.jpg",
+      "width": 1920,
+      "height": 2515,
+      "caption": [
+        {
+          "text": "Pau Gasol",
+          "href": "https://en.wikipedia.org/wiki/Pau_Gasol"
+        },
+        {
+          "text": ", who won two titles with the Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-901067",
+      "title": "James Worthy",
+      "pageUrl": "https://en.wikipedia.org/wiki/James_Worthy",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/James_Worthy_2011_%28cropped%29.webp/960px-James_Worthy_2011_%28cropped%29.webp",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/James_Worthy_2011_%28cropped%29.webp",
+      "width": 1920,
+      "height": 2190,
+      "caption": [
+        {
+          "text": "James Worthy",
+          "href": "https://en.wikipedia.org/wiki/James_Worthy"
+        },
+        {
+          "text": ", a Showtime forward for the Lakers."
+        }
+      ]
+    },
+    {
+      "id": "wiki-255645",
+      "title": "Wilt Chamberlain",
+      "pageUrl": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg/960px-Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg",
+      "width": 1920,
+      "height": 2561,
+      "caption": [
+        {
+          "text": "Wilt Chamberlain",
+          "href": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+        },
+        {
+          "text": ", who won a championship with the Lakers in 1972."
+        }
+      ]
+    },
+    {
+      "id": "wiki-419485",
+      "title": "Elgin Baylor",
+      "pageUrl": "https://en.wikipedia.org/wiki/Elgin_Baylor",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Elgin_Baylor_Night_program-%28cropped%29.jpg/960px-Elgin_Baylor_Night_program-%28cropped%29.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Elgin_Baylor_Night_program-%28cropped%29.jpg",
+      "width": 1920,
+      "height": 1913,
+      "caption": [
+        {
+          "text": "Elgin Baylor",
+          "href": "https://en.wikipedia.org/wiki/Elgin_Baylor"
+        },
+        {
+          "text": ", the Lakers' forward through the 1960s."
+        }
+      ]
+    },
+    {
+      "id": "wiki-37406980",
+      "title": "Jeanie Buss",
+      "pageUrl": "https://en.wikipedia.org/wiki/Jeanie_Buss",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Jeanie_Buss_2016.jpg/960px-Jeanie_Buss_2016.jpg",
+      "exportUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Jeanie_Buss_2016.jpg",
+      "width": 1920,
+      "height": 3222,
+      "caption": [
+        {
+          "text": "Jeanie Buss",
+          "href": "https://en.wikipedia.org/wiki/Jeanie_Buss"
+        },
+        {
+          "text": ", controlling owner of the Los Angeles Lakers."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}
